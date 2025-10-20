@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Doação Solidária</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Quicksand:wght@500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="header">
+    <img src="logo-doacao-brasil-pastel.png" alt="Logo Doação Brasil" class="logo" />
+    <nav class="nav-menu">
+      <a href="#sobre" class="nav-link">Sobre</a>
+      <a href="#produtos" class="nav-link">Produtos</a>
+      <a href="#doar" class="nav-link">Doar</a>
+      <a href="#contato" class="nav-link">Contato</a>
+    </nav>
+  </header>
+
+  <section class="carousel">
+    <div class="carousel-slide active">
+      <img src="ilustracao-solidariedade-1.png" alt="Ilustração Solidariedade" class="carousel-img" />
+      <h1>Juntos podemos alimentar sonhos</h1>
+      <p>Transforme sua doação em esperança para muitas famílias.</p>
+    </div>
+    <div class="carousel-slide">
+      <img src="ilustracao-solidariedade-2.png" alt="Ilustração Doação" class="carousel-img" />
+      <h1>Doe com o coração aberto</h1>
+      <p>Cada alimento doado é um passo contra a fome no Brasil.</p>
+    </div>
+    <div class="carousel-slide">
+      <img src="ilustracao-solidariedade-3.png" alt="Ilustração Apoio" class="carousel-img" />
+      <h1>Faça parte da mudança</h1>
+      <p>Suas ações geram sorrisos e fortalecem nossa comunidade.</p>
+    </div>
+  </section>
+
+  <section id="sobre" class="about-section">
+    <h2>Por que doar?</h2>
+    <div class="card-container">
+      <div class="card">
+        <img src="icone-cesta-pastel.png" alt="Cesta de alimentos" />
+        <h3>Alimente vidas</h3>
+        <p>Milhões de brasileiros enfrentam a fome todos os dias. Sua doação pode transformar realidades.</p>
+      </div>
+      <div class="card">
+        <img src="icone-seguro-pastel.png" alt="Plataforma segura" />
+        <h3>Seguro e fácil</h3>
+        <p>Cadastro simples para você doar com segurança e transparência.</p>
+      </div>
+      <div class="card">
+        <img src="icone-impacto-pastel.png" alt="Impacto social" />
+        <h3>Acompanhe o impacto</h3>
+        <p>Veja em tempo real o alcance da sua solidariedade e inspire mais pessoas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="produtos" class="products-section">
+    <h2>Produtos que você pode doar</h2>
+    <table class="product-table">
+      <thead>
+        <tr>
+          <th>Produto</th>
+          <th>Quantidade</th>
+          <th>Preço unitário</th>
+          <th>Subtotal</th>
+        </tr>
+      </thead>
+      <tbody id="product-list">
+        <!-- preenchido pelo script -->
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="3" class="total-label">Total da doação</td>
+          <td id="totalValue">R$ 0,00</td>
+        </tr>
+      </tfoot>
+    </table>
+  </section>
+
+  <section id="doar" class="donation-section">
+    <h2>Cadastre-se para doar</h2>
+    <form id="login-form" class="form">
+      <input type="email" id="email" placeholder="Seu melhor e-mail" required />
+      <input type="password" id="password" placeholder="Senha (mínimo 6 caracteres)" minlength="6" required />
+      <button type="submit" class="btn-submit">Cadastrar e confirmar</button>
+      <p id="feedback" class="feedback"></p>
+    </form>
+    <button id="finalizarDoacao" class="btn-finish" disabled>Finalizar doação</button>
+  </section>
+
+  <footer class="footer">
+    <p>Projeto Doação Brasil &copy; 2025 | Unidos contra a fome</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
